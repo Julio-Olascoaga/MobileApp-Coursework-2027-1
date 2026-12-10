@@ -151,6 +151,6 @@ All commits by the team members, by delivery and author (team fork [MiguelCruz10
 
 <img src="docs/img/03_entrega1_evento_fondos_cero.png" width="480" alt="Water leak expense event with FONDOS EN CERO message">
 
-**Entrega 2 / Delivery 2 · Video.** Grabación en un celular Android con la versión de Google Play: la ficha de EDU Tycoon, las decoraciones en el campus, el catálogo **DECORAR** y el asesor Ing. Cárdenas. / Screen recording on an Android phone with the Google Play build: decorations on the campus, the DECORAR catalog and the Ing. Cárdenas advisor.
+**Entrega 2 / Delivery 2 · Video.** Grabación en un celular Android con la versión de Google Play: la ficha de EDU Tycoon, las decoraciones en el campus, el catálogo **DECORAR** y el asesor Ing. Cárdenas. / Screen recording on an Android phone with the Google Play build: the EDU Tycoon store listing, decorations on the campus, the DECORAR catalog and the Ing. Cárdenas advisor.
 
-El video está adjunto en la descripción del pull request de esta entrega. / The video is attached to the description of this submission's pull request.
+https://github.com/user-attachments/assets/c22e2dc0-0a20-489c-9561-c6d17210cd0b
