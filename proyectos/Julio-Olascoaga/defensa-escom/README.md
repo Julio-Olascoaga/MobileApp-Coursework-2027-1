@@ -53,7 +53,7 @@ Proyecto de equipo de 4 integrantes. El repositorio es de Julio-Olascoaga y cada
 | 12 | v1.6 | Mundo 1 con 6 niveles, Mundo 2, 4 cartas, 3 enemigos y jefe del Mundo 2 | Reyes Olascoaga Julio César | [PR #13](https://github.com/Julio-Olascoaga/defensa-escom/pull/13) |
 | — | — | Desbloqueo de niveles en el panel de depuración | Reyes Olascoaga Julio César | [PR #15](https://github.com/Julio-Olascoaga/defensa-escom/pull/15) |
 
-Integrantes y cuentas de GitHub: Cruz Villa Miguel Ángel, Hernández Alonso Diego Raymundo ([@DiegoRHA030427](https://github.com/DiegoRHA030427)), Martínez Martínez Carlos Daniel ([@Carlos-Daniel-MM](https://github.com/Carlos-Daniel-MM)) y Reyes Olascoaga Julio César ([@Julio-Olascoaga](https://github.com/Julio-Olascoaga)), dueño del repositorio, quien también fusionó los PR #2 y #3.
+Integrantes y cuentas de GitHub: Cruz Villa Miguel Ángel ([@MiguelCruz10](https://github.com/MiguelCruz10)), Hernández Alonso Diego Raymundo ([@DiegoRHA030427](https://github.com/DiegoRHA030427)), Martínez Martínez Carlos Daniel ([@Carlos-Daniel-MM](https://github.com/Carlos-Daniel-MM)) y Reyes Olascoaga Julio César ([@Julio-Olascoaga](https://github.com/Julio-Olascoaga)), dueño del repositorio, quien también fusionó los PR #2 y #3.
 
 **Licencias de recursos:** la fuente Nunito usa la SIL Open Font License (`art/fonts/OFL.txt`). La música y los efectos los generó el equipo con código (`tools/audio_src/make_audio.py`). El repositorio no tiene un archivo de licencia del código.
 
