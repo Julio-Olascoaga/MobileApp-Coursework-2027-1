@@ -69,22 +69,40 @@ La [Actividad 6. Entrega final de proyectos por fork](ACTIVIDAD_06.md) correspon
 <summary><b>Julio-Olascoaga</b> (equipo con <b>DiegoRHA030427</b>, <b>Carlos-Daniel-MM</b> y <b>MiguelCruz10</b>) · Defensa ESCOM · EduTycoon</summary>
 <br>
 
-| Proyecto | Qué se entrega | Ficha |
-|---|---|---|
-| Defensa ESCOM | Juego original de defensa de carriles para Android y PC en Godot 4, hecho desde cero por el equipo: 2 mundos, 12 niveles, 7 cartas, 8 enemigos y 2 jefes (v1.6); prueba cerrada en Google Play · [`Julio-Olascoaga/defensa-escom`](https://github.com/Julio-Olascoaga/defensa-escom) | [Ver](proyectos/Julio-Olascoaga/defensa-escom/README.md) |
-| EduTycoon | Regla de saldo no negativo y decoraciones del campus IPN con bonos de popularidad, huelgas estudiantiles y el asesor Ing. Cárdenas (Kotlin y libGDX); 10 pruebas unitarias · [PR integrado #11](https://github.com/gabrielhuav/EDU_Tycoon/pull/11) | [Ver](proyectos/Julio-Olascoaga/edu-tycoon/README.md) |
-
-**Defensa ESCOM**
-
-<img src="proyectos/Julio-Olascoaga/defensa-escom/docs/img/v1.4-combat.png" width="200" loading="lazy" alt="Defensa ESCOM: combate con defensores y enemigos animados">
-<img src="proyectos/Julio-Olascoaga/defensa-escom/docs/img/v1.6-level-select-w2.png" width="200" loading="lazy" alt="Defensa ESCOM: selección de niveles del Mundo 2">
-<img src="proyectos/Julio-Olascoaga/defensa-escom/docs/img/v1.6-boss-phase2.png" width="200" loading="lazy" alt="Defensa ESCOM: jefa del Mundo 2">
-
-**EduTycoon**
-
-<img src="proyectos/Julio-Olascoaga/edu-tycoon/docs/img/01_entrega1_ejecucion.png" width="260" loading="lazy" alt="EduTycoon: el juego corriendo en Android">
-<img src="proyectos/Julio-Olascoaga/edu-tycoon/docs/img/02_entrega1_saldo_insuficiente.png" width="260" loading="lazy" alt="EduTycoon: aviso de saldo insuficiente">
-<img src="proyectos/Julio-Olascoaga/edu-tycoon/docs/img/03_entrega1_evento_fondos_cero.png" width="260" loading="lazy" alt="EduTycoon: un evento de gasto deja los fondos en cero">
+<table>
+<tr>
+<th width="50%">🛡️ Defensa ESCOM</th>
+<th width="50%">🏫 EduTycoon</th>
+</tr>
+<tr>
+<td align="center">
+<img src="https://img.shields.io/badge/Godot-4-478CBF?logo=godotengine&amp;logoColor=white" alt="Godot 4">
+<img src="https://img.shields.io/badge/Android_y_PC-3DDC84?logo=android&amp;logoColor=white" alt="Android y PC">
+<img src="https://img.shields.io/badge/Google_Play-prueba_cerrada-414141?logo=googleplay&amp;logoColor=white" alt="Prueba cerrada en Google Play">
+</td>
+<td align="center">
+<img src="https://img.shields.io/badge/Kotlin-2.2-7F52FF?logo=kotlin&amp;logoColor=white" alt="Kotlin 2.2">
+<img src="https://img.shields.io/badge/libGDX-1.14-E74C3C" alt="libGDX 1.14">
+<img src="https://img.shields.io/badge/PR_%2311-fusionado-8957E5?logo=github&amp;logoColor=white" alt="PR #11 fusionado">
+</td>
+</tr>
+<tr>
+<td align="center"><a href="proyectos/Julio-Olascoaga/defensa-escom/docs/img/v1.4-combat.png"><img src="proyectos/Julio-Olascoaga/defensa-escom/docs/img/v1.4-combat.png" width="400" alt="Defensa ESCOM: combate con defensores y enemigos animados"></a></td>
+<td align="center"><a href="proyectos/Julio-Olascoaga/edu-tycoon/docs/img/03_entrega1_evento_fondos_cero.png"><img src="proyectos/Julio-Olascoaga/edu-tycoon/docs/img/03_entrega1_evento_fondos_cero.png" width="400" alt="EduTycoon: un evento de gasto deja los fondos en cero"></a></td>
+</tr>
+<tr>
+<td align="center"><a href="proyectos/Julio-Olascoaga/defensa-escom/docs/img/v1.6-level-select-w2.png"><img src="proyectos/Julio-Olascoaga/defensa-escom/docs/img/v1.6-level-select-w2.png" width="196" alt="Defensa ESCOM: selección de niveles del Mundo 2"></a> <a href="proyectos/Julio-Olascoaga/defensa-escom/docs/img/v1.6-boss-phase2.png"><img src="proyectos/Julio-Olascoaga/defensa-escom/docs/img/v1.6-boss-phase2.png" width="196" alt="Defensa ESCOM: jefa del Mundo 2"></a></td>
+<td align="center"><a href="proyectos/Julio-Olascoaga/edu-tycoon/docs/img/01_entrega1_ejecucion.png"><img src="proyectos/Julio-Olascoaga/edu-tycoon/docs/img/01_entrega1_ejecucion.png" width="196" alt="EduTycoon: el juego corriendo en Android"></a> <a href="proyectos/Julio-Olascoaga/edu-tycoon/docs/img/02_entrega1_saldo_insuficiente.png"><img src="proyectos/Julio-Olascoaga/edu-tycoon/docs/img/02_entrega1_saldo_insuficiente.png" width="196" alt="EduTycoon: aviso de saldo insuficiente"></a></td>
+</tr>
+<tr>
+<td>Juego original de defensa de carriles hecho <b>desde cero</b> por el equipo, con humor escolar de la ESCOM.<br><br><b>2 mundos · 12 niveles · 7 cartas · 8 enemigos · 2 jefes</b> (v1.6)</td>
+<td>Aportaciones del equipo a un juego tycoon de Android ya existente: regla de saldo no negativo y <b>decoraciones del campus IPN</b> con bonos de popularidad, huelgas estudiantiles y el asesor Ing. Cárdenas.<br><br><b>10 pruebas unitarias · prueba de migración de Room 6 → 7</b></td>
+</tr>
+<tr>
+<td align="center">📄 <a href="proyectos/Julio-Olascoaga/defensa-escom/README.md"><b>Ficha del proyecto</b></a> · 💻 <a href="https://github.com/Julio-Olascoaga/defensa-escom">Código fuente</a></td>
+<td align="center">📄 <a href="proyectos/Julio-Olascoaga/edu-tycoon/README.md"><b>Ficha del proyecto</b></a> · 🔀 <a href="https://github.com/gabrielhuav/EDU_Tycoon/pull/11">PR #11</a> · ▶️ <a href="proyectos/Julio-Olascoaga/edu-tycoon/README.md#evidencias--evidence">Video</a></td>
+</tr>
+</table>
 
 </details>
 

@@ -88,22 +88,40 @@ Videos: [Lexi (Angelricardotgc)](https://youtu.be/zM1knQq__Vo) · [POW (Angelric
 <summary><b>Julio-Olascoaga</b> (team with <b>DiegoRHA030427</b>, <b>Carlos-Daniel-MM</b> &amp; <b>MiguelCruz10</b>) · Defensa ESCOM · EduTycoon</summary>
 <br>
 
-| Project | What is submitted | Page |
-|---|---|---|
-| Defensa ESCOM | Original lane defense game for Android and PC in Godot 4, built from scratch by the team: 2 worlds, 12 levels, 7 cards, 8 enemies and 2 bosses (v1.6); Google Play closed testing · [`Julio-Olascoaga/defensa-escom`](https://github.com/Julio-Olascoaga/defensa-escom) | [Open](proyectos/Julio-Olascoaga/defensa-escom/README.md) |
-| EduTycoon | Non-negative balance rule and IPN campus decorations with popularity bonuses, student strikes and the Ing. Cárdenas advisor (Kotlin and libGDX); 10 unit tests · [integrated PR #11](https://github.com/gabrielhuav/EDU_Tycoon/pull/11) | [Open](proyectos/Julio-Olascoaga/edu-tycoon/README.md) |
-
-**Defensa ESCOM**
-
-<img src="proyectos/Julio-Olascoaga/defensa-escom/docs/img/v1.4-combat.png" width="200" loading="lazy" alt="Defensa ESCOM: combat with animated defenders and enemies">
-<img src="proyectos/Julio-Olascoaga/defensa-escom/docs/img/v1.6-level-select-w2.png" width="200" loading="lazy" alt="Defensa ESCOM: World 2 level select">
-<img src="proyectos/Julio-Olascoaga/defensa-escom/docs/img/v1.6-boss-phase2.png" width="200" loading="lazy" alt="Defensa ESCOM: World 2 boss">
-
-**EduTycoon**
-
-<img src="proyectos/Julio-Olascoaga/edu-tycoon/docs/img/01_entrega1_ejecucion.png" width="260" loading="lazy" alt="EduTycoon: game running on Android">
-<img src="proyectos/Julio-Olascoaga/edu-tycoon/docs/img/02_entrega1_saldo_insuficiente.png" width="260" loading="lazy" alt="EduTycoon: insufficient balance warning">
-<img src="proyectos/Julio-Olascoaga/edu-tycoon/docs/img/03_entrega1_evento_fondos_cero.png" width="260" loading="lazy" alt="EduTycoon: expense event leaves the funds at zero">
+<table>
+<tr>
+<th width="50%">🛡️ Defensa ESCOM</th>
+<th width="50%">🏫 EduTycoon</th>
+</tr>
+<tr>
+<td align="center">
+<img src="https://img.shields.io/badge/Godot-4-478CBF?logo=godotengine&amp;logoColor=white" alt="Godot 4">
+<img src="https://img.shields.io/badge/Android_%26_PC-3DDC84?logo=android&amp;logoColor=white" alt="Android and PC">
+<img src="https://img.shields.io/badge/Google_Play-closed_testing-414141?logo=googleplay&amp;logoColor=white" alt="Google Play closed testing">
+</td>
+<td align="center">
+<img src="https://img.shields.io/badge/Kotlin-2.2-7F52FF?logo=kotlin&amp;logoColor=white" alt="Kotlin 2.2">
+<img src="https://img.shields.io/badge/libGDX-1.14-E74C3C" alt="libGDX 1.14">
+<img src="https://img.shields.io/badge/PR_%2311-merged-8957E5?logo=github&amp;logoColor=white" alt="PR #11 merged">
+</td>
+</tr>
+<tr>
+<td align="center"><a href="proyectos/Julio-Olascoaga/defensa-escom/docs/img/v1.4-combat.png"><img src="proyectos/Julio-Olascoaga/defensa-escom/docs/img/v1.4-combat.png" width="400" alt="Defensa ESCOM: combat with animated defenders and enemies"></a></td>
+<td align="center"><a href="proyectos/Julio-Olascoaga/edu-tycoon/docs/img/03_entrega1_evento_fondos_cero.png"><img src="proyectos/Julio-Olascoaga/edu-tycoon/docs/img/03_entrega1_evento_fondos_cero.png" width="400" alt="EduTycoon: expense event leaves the funds at zero"></a></td>
+</tr>
+<tr>
+<td align="center"><a href="proyectos/Julio-Olascoaga/defensa-escom/docs/img/v1.6-level-select-w2.png"><img src="proyectos/Julio-Olascoaga/defensa-escom/docs/img/v1.6-level-select-w2.png" width="196" alt="Defensa ESCOM: World 2 level select"></a> <a href="proyectos/Julio-Olascoaga/defensa-escom/docs/img/v1.6-boss-phase2.png"><img src="proyectos/Julio-Olascoaga/defensa-escom/docs/img/v1.6-boss-phase2.png" width="196" alt="Defensa ESCOM: World 2 boss"></a></td>
+<td align="center"><a href="proyectos/Julio-Olascoaga/edu-tycoon/docs/img/01_entrega1_ejecucion.png"><img src="proyectos/Julio-Olascoaga/edu-tycoon/docs/img/01_entrega1_ejecucion.png" width="196" alt="EduTycoon: game running on Android"></a> <a href="proyectos/Julio-Olascoaga/edu-tycoon/docs/img/02_entrega1_saldo_insuficiente.png"><img src="proyectos/Julio-Olascoaga/edu-tycoon/docs/img/02_entrega1_saldo_insuficiente.png" width="196" alt="EduTycoon: insufficient balance warning"></a></td>
+</tr>
+<tr>
+<td>Original lane defense game built <b>from scratch</b> by the team, with ESCOM school humor.<br><br><b>2 worlds · 12 levels · 7 cards · 8 enemies · 2 bosses</b> (v1.6)</td>
+<td>Team contributions to an existing Android tycoon game: a non-negative balance rule and <b>IPN campus decorations</b> with popularity bonuses, student strikes and the Ing. Cárdenas advisor.<br><br><b>10 unit tests · Room 6 → 7 migration test</b></td>
+</tr>
+<tr>
+<td align="center">📄 <a href="proyectos/Julio-Olascoaga/defensa-escom/README.md"><b>Project page</b></a> · 💻 <a href="https://github.com/Julio-Olascoaga/defensa-escom">Source code</a></td>
+<td align="center">📄 <a href="proyectos/Julio-Olascoaga/edu-tycoon/README.md"><b>Project page</b></a> · 🔀 <a href="https://github.com/gabrielhuav/EDU_Tycoon/pull/11">PR #11</a> · ▶️ <a href="proyectos/Julio-Olascoaga/edu-tycoon/README.md#evidencias--evidence">Video</a></td>
+</tr>
+</table>
 
 </details>
 
